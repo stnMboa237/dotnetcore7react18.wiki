@@ -15,8 +15,11 @@ Elisabeth GED est une application dont le but est de permettre aux membres du st
 
 ## Quelle problème Elisabeth GED resoud elle?
 Les soucis ic sont majeurs á savoir:
-difficultés etr perte de temps dans la recherche de documents basée sur un mot clé, le titre du document etc...
-difficultés dans la 
+difficultés et perte de temps lors des recherches de documents basées sur un mot clé.
+difficultés et perte de temps lors des recherches de documents basées sur un mot clé.
+difficultés et perte de temps lors des recherches de documents basées sur un mot clé.
+difficultés et perte de temps lors des recherches de documents basées sur un mot clé.
+difficultés et perte de temps lors des recherches de documents basées sur un mot clé.
 Elle augmentera la productivité des membres du staff d'Elisabeth car ils gagneront en efficacité et surtout en temps lors de la recherche de documents.
 
 
